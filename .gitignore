@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit .env!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs & logs
+dist/
+build/
+logs/
+*.log
+.DS_Store
+
+.env
+server/.env
+client/.env
+node_modules
